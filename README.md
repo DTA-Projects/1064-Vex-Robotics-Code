@@ -28,7 +28,13 @@ Open any project folder in **VEXcode Pro (V5)** and build. Build artifacts are w
 
 ## License
 
-[MIT](LICENSE) © 2026 David Thomas Arredondo
+The original robot code in `*/src/main.cpp` is licensed under [GNU GPLv3](LICENSE) (`GPL-3.0-only`).
+
+Original documentation, including this README, guides and diagrams, is licensed under [CC BY-SA 4.0](LICENSE-DOCS). Credit [DTA-Projects](https://github.com/DTA-Projects/1064-Vex-Robotics-Code), link to the license, indicate changes and share adaptations under the same or a compatible license.
+
+VEX SDK components, generated build files and vendor templates are excluded. Check the vendor terms before distributing a linked binary.
+
+Third-party materials retain their own terms. Earlier versions distributed under the [MIT license](https://github.com/DTA-Projects/1064-Vex-Robotics-Code/blob/e6ae274ec67118031dbc218017797d193a9aae79/LICENSE) retain those terms.
 
 ## Status
 
